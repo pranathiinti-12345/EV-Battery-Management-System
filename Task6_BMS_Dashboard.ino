@@ -1,6 +1,6 @@
 #define BLYNK_TEMPLATE_ID "TMPL3kv0kdWoE"
 #define BLYNK_TEMPLATE_NAME "EV Battery Management System"
-#define BLYNK_AUTH_TOKEN "leCPmMdARM2C9WYxidfXajVd1qyzVkel"
+#define BLYNK_AUTH_TOKEN "enter your auth token"
 
 #define BLYNK_PRINT Serial
 
